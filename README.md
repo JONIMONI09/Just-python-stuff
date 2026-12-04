@@ -1,6 +1,4 @@
-  ## Simple password program
-
- 
+##Simple ai thing
 
 
 
